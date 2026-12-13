@@ -67,7 +67,7 @@ A focused **60-problem roadmap** for mastering stack, queue, and deque patterns 
 | ✅ | 10 | [71. Simplify Path](https://leetcode.com/problems/simplify-path/) | 🟡 Medium | Path normalization |
 | ✅ | 11 | [394. Decode String](https://leetcode.com/problems/decode-string/) | 🟡 Medium | Nested encoding |
 | ✅ | 12 | [227. Basic Calculator Ii](https://leetcode.com/problems/basic-calculator-ii/) | 🟡 Medium | Operator precedence |
-| [ ] | 13 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | 🟡 Medium | Collision simulation |
+| ✅ | 13 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | 🟡 Medium | Collision simulation |
 | [ ] | 14 | [402. Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | 🟡 Medium | Greedy + monotonic stack |
 | [ ] | 15 | [946. Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | 🟡 Medium | Stack simulation |
 | [ ] | 16 | [1249. Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/) | 🟡 Medium | Parentheses validation |
