@@ -1,5 +1,5 @@
 class Solution:
-    def asteroidCollision(self, asteroids: list[int]) -> list[int]:
+    def asteroidCollision(self, asteroids):
         stack = [asteroids[0]]
 
         for num in asteroids[1:]:
