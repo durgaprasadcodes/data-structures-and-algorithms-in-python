@@ -70,7 +70,7 @@ A focused **60-problem roadmap** for mastering stack, queue, and deque patterns 
 | ✅ | 13 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | 🟡 Medium | Collision simulation |
 | ✅ | 14 | [402. Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | 🟡 Medium | Greedy + monotonic stack |
 | ✅ | 15 | [946. Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | 🟡 Medium | Stack simulation |
-| [ ] | 16 | [1249. Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/) | 🟡 Medium | Parentheses validation |
+| ✅ | 16 | [1249. Minimum Remove to Make Valid Parentheses](https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/) | 🟡 Medium | Parentheses validation |
 | [ ] | 17 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | 🟡 Medium | Balance counting |
 | [ ] | 18 | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | 🟡 Medium | Nested structure evaluation |
 
