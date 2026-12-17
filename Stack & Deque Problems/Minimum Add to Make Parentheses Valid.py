@@ -1,5 +1,4 @@
 class Solution:
-
     def minAddToMakeValid(self, s: str) -> int:
 
         count = neg = 0
