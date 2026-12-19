@@ -96,7 +96,7 @@ A focused **60-problem roadmap** for mastering stack, queue, and deque patterns 
 
 | Done | # | LeetCode Problem | Difficulty | Pattern / Focus |
 |:--:|--:|:--|:--:|:--|
-| [ ] | 19 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | 🟡 Medium | Next greater element |
+| ✅ | 19 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | 🟡 Medium | Next greater element |
 | [ ] | 20 | [503. Next Greater Element Ii](https://leetcode.com/problems/next-greater-element-ii/) | 🟡 Medium | Circular next greater |
 | [ ] | 21 | [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | 🟡 Medium | Previous greater element |
 | [ ] | 22 | [1475. Final Prices With A Special Discount In A Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | 🟡 Medium | Next smaller element |
