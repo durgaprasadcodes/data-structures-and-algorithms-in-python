@@ -10,4 +10,5 @@ class Solution:
                 res += arr[mid] * (mid - left) * (i - mid)
 
             stack.append(i)
+
         return res % (10**9 + 7)
