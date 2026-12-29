@@ -14,3 +14,19 @@ class Solution:
             stack.append(num)
 
         return res[::-1]
+
+
+class Solution:
+    def finalPrices(self, prices: list[int]) -> list[int]:
+
+        stack = []
+
+        for i in range(len(prices)):
+            num = prices[i]
+            while stack and prices[stack[-1]] >= num:
+                idx = stack.pop()
+                prices[idx] -= num
+
+            stack.append(i)
+
+        return prices
