@@ -99,7 +99,7 @@ A focused **60-problem roadmap** for mastering stack, queue, and deque patterns 
 | ✅ | 19 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | 🟡 Medium | Next greater element |
 | ✅ | 20 | [503. Next Greater Element Ii](https://leetcode.com/problems/next-greater-element-ii/) | 🟡 Medium | Circular next greater |
 | ✅ | 21 | [901. Online Stock Span](https://leetcode.com/problems/online-stock-span/) | 🟡 Medium | Previous greater element |
-| [ ] | 22 | [1475. Final Prices With A Special Discount In A Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | 🟡 Medium | Next smaller element |
+| ✅ | 22 | [1475. Final Prices With A Special Discount In A Shop](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/) | 🟡 Medium | Next smaller element |
 | ✅ | 23 | [907. Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) | 🟡 Medium | Monotonic stack + contribution |
 | ✅ | 24 | [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | 🟡 Medium | Subarray min/max contribution |
 | [ ] | 25 | [1856. Maximum Subarray Min-Product](https://leetcode.com/problems/maximum-subarray-min-product/) | 🟡 Medium | Prefix sum + monotonic stack |
